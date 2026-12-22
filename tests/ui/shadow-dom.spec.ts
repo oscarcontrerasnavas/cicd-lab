@@ -1,4 +1,4 @@
-import { test, expect } from "../src/fixtures/test-fixture";
+import { test, expect } from "../../src/fixtures/test-fixture";
 
 test.describe("How to Automate Shadow DOM in Selenium and Playwright", async () => {
   test.beforeEach(async ({ pm }) => {

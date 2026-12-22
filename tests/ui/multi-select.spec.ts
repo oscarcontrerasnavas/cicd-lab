@@ -1,5 +1,5 @@
 import { test, expect } from "@playwright/test";
-import { PageManager } from "../src/PageManager";
+import { PageManager } from "../../src/PageManager";
 
 test.beforeEach(async ({ page }) => {
   await page.goto("/practice");
