@@ -1,0 +1,22 @@
+{
+  "articles": [
+    {
+      "slug": "mocked-slug-does-not-exist",
+      "title": "Mocked Title",
+      "description": "Mocked description",
+      "body": "Mocked body",
+      "tagList": ["qa career", "Bondar Academy", "QA Skills", "Value-Focused"],
+      "createdAt": "2024-01-27T21:52:32.682Z",
+      "updatedAt": "2024-01-27T21:52:32.682Z",
+      "favorited": false,
+      "favoritesCount": 0,
+      "author": {
+        "username": "Oscar Contreras",
+        "bio": null,
+        "image": "https://storage.googleapis.com/bondar-academy-visuals/Android.png",
+        "following": false
+      }
+    }
+  ],
+  "articlesCount": 1
+}
