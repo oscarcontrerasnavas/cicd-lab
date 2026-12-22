@@ -58,7 +58,7 @@ test.describe("Multi-Select", async () => {
           .filter((value) => value !== target),
       option1.toLocaleLowerCase(),
     );
-    console.log(to_deselect);
+    // console.log(to_deselect);
     await select.selectOption([option1.toLowerCase()]);
     const selected = await select.evaluate((element: HTMLSelectElement) => {
       return [...element.selectedOptions].map((option) => option.value);
@@ -79,7 +79,7 @@ test.describe("Multi-Select", async () => {
     const selected = await card
       .locator('[data-testid="ms-tag"]')
       .allInnerTexts();
-    console.log(selected);
+    // console.log(selected);
     expect(selected).toEqual(["JavaScript\n×", "TypeScript\n×", "Java\n×"]);
     await expect(result).toHaveText(`"${option}" tag removed — 3 remaining`);
   });
