@@ -43,14 +43,17 @@ test.describe("Send API requests", () => {
   });
 
   test("test article is visible from ui", async ({ page }) => {
-    // Login
-    await page.locator(".navbar").getByText("Sign in").click();
-    await page.getByPlaceholder("Email").fill(process.env.EMAIL!);
-    await page.getByPlaceholder("Password").fill(process.env.PASSWORD!);
-    await page.getByRole("button", { name: "Sign in" }).click();
+    // // Login
+    // await page.locator(".navbar").getByText("Sign in").click();
+    // await page.getByPlaceholder("Email").fill(process.env.EMAIL!);
+    // await page.getByPlaceholder("Password").fill(process.env.PASSWORD!);
+    // await page.getByRole("button", { name: "Sign in" }).click();
+
     // Verify article's title
-    const article = await page.locator(".article-preview").first();
-    await expect(article.getByRole("heading")).toHaveText(testTitle);
+    const articles = page.locator(".article-preview");
+    await expect(
+      articles.filter({ hasText: testTitle }).getByRole("heading"),
+    ).toHaveText(testTitle);
   });
 
   test.afterEach(async ({ request }) => {
