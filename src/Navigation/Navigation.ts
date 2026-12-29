@@ -11,4 +11,8 @@ export class Navigation {
     await this.page.goto("/practice");
     await this.page.getByText("Shadow DOM").click();
   }
+
+  async toDatePickerPage() {
+    await this.page.goto("https://qaplayground.com/practice/date-picker");
+  }
 }
