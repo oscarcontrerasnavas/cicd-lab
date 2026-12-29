@@ -1,7 +1,7 @@
 import { Page, Locator } from "@playwright/test";
 
 export class ShadowDomPage {
-  readonly page: Page;
+  private readonly page: Page;
   private $s01Card: Locator;
   private $s01Result: Locator;
 
